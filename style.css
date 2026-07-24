@@ -1,0 +1,77 @@
+:root {
+    --main-bg: #f0f0f0;
+    --text-color: #333333;
+    --font-size: 16px;
+}
+body {
+    background-color: var(--main-bg);
+    color: var(--text-color);
+    font-size: var(--font-size);
+    height: 2000px;
+    padding: 20px;
+}
+.box {
+    width: 150px;
+    height: 50px;
+    background-color: lightblue;
+    margin: 10px;
+    border: 1px solid blue;
+}
+.static-box {
+    position: static;
+}
+.relative-box {
+    position: relative;
+    top: 20px;
+    left: 20px;
+}
+.container {
+    position: relative;
+    width: 300px;
+    height: 150px;
+    background-color: lightgray;
+    border: 1px solid gray;
+}
+.absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+.fixed-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+.sticky-box {
+    position: sticky;
+    top: 0;
+    background-color: yellow;
+}
+.pseudo-before-after::before {
+    content: "BOSHI - ";
+    color: red;
+}
+.pseudo-before-after::after {
+    content: " - OXIRI";
+    color: red;
+}
+.pseudo-first::first-letter {
+    font-size: 2em;
+    color: blue;
+    font-weight: bold;
+}
+.pseudo-first::first-line {
+    background-color: lightyellow;
+}
+ul li::marker {
+    color: red;
+    font-weight: bold;
+}
+input::placeholder {
+    color: green;
+    font-style: italic;
+}
+.pseudo-selection::selection {
+    background-color: black;
+    color: white;
+}
